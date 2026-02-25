@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CadastroCliente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Cadastro</h1>
+
+        <div class="inputDiv">
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo" required><br><br>
+            <input type="email" name="email" id="email" placeholder="example@gmail.com" required><br><br>   
+            <button id="btnCadastrar">Cadastrar</button>
+        </div>
+        <div class="usersList">
+            <h2>Lista de Usuários</h2>
+            <ul id="listaClientes">
+            </ul>
+        </div>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
